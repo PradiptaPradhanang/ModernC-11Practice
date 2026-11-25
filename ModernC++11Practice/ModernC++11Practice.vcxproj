@@ -20,6 +20,12 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="abundantnumbers.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="processlister.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="headers.hpp" />
+    <ClInclude Include="main.hpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>

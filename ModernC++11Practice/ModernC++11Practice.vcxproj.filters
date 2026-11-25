@@ -2,5 +2,11 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <ClCompile Include="abundantnumbers.cpp" />
+    <ClCompile Include="processlister.cpp" />
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="headers.hpp" />
+    <ClInclude Include="main.hpp" />
   </ItemGroup>
 </Project>

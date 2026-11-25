@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ModernC++11Practice/ModernC++11Practice.vcxproj" />
+  <Project Path="ModernC++11Practice/ModernC++11Practice.vcxproj" Id="39fdb8fe-e8c5-4331-bd95-cae20672bfe8" />
 </Solution>
