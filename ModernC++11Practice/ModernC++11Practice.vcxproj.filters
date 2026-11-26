@@ -1,9 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="abundantnumbers.cpp" />
-    <ClCompile Include="processlister.cpp" />
+    <ClCompile Include="1_abundantnumbers.cpp" />
+    <ClCompile Include="2_processlister.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="3_temporaryLogFiles.cpp" />
+    <ClCompile Include="4_measuringtime.cpp" />
+    <ClCompile Include="5_priorityqueue.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="headers.hpp" />

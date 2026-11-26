@@ -3,5 +3,8 @@
 int main()
 {
 	//abundantNumber::main_abundant_numbers();
-	processListener::processlister_main();
+	//processListener::processlister_main();
+	//temporaryLogFiles::temporaryLogFiles_main();
+	//measuringTime::measuringTime_main();
+	priorityQueue::priorityQueue_main();
 }
