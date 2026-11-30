@@ -7,5 +7,7 @@ int main()
 	//temporaryLogFiles::temporaryLogFiles_main();
 	//measuringTime::measuringTime_main();
 	//priorityQueue::priorityQueue_main();
-	frequentElement::frequentElement_main();
+	//frequentElement::frequentElement_main();
+	//quickSort::quickSort_main();
+	doubleBuffer::doubleBuffer_main();
 }

@@ -8,3 +8,6 @@
 #include <chrono>//4
 #include <thread>//4
 #include<map>//6
+#include<array>//7
+#include<thread>//7
+#include<mutex>//7

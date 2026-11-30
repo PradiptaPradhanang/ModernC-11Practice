@@ -8,6 +8,8 @@
     <ClCompile Include="4_measuringtime.cpp" />
     <ClCompile Include="5_priorityqueue.cpp" />
     <ClCompile Include="6_Frequentelement.cpp" />
+    <ClCompile Include="7_quicksort.cpp" />
+    <ClCompile Include="8_doublebuffer.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="headers.hpp" />
